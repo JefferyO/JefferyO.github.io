@@ -6,7 +6,7 @@ author_profile: true
 excerpt: "Publications, preprints, and ongoing research by Jiefu Ou."
 ---
 
-My work spans reinforcement learning for language-model agents, code understanding and generation, and grounded scientific reasoning. See also [Google Scholar]({{ site.author.googlescholar }}).
+My work focuses on post-training and evaluation for LLMs and agents, with applications to code generation and AI for Science. See also [Google Scholar]({{ site.author.googlescholar }}).
 
 *\* indicates equal contribution.*
 

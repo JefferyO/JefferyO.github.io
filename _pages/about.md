@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Jiefu Ou"
-excerpt: "Reinforcement learning, code understanding, and grounded scientific reasoning."
+excerpt: "Post-training and evaluation for LLMs and agents, with applications to code generation and AI for Science."
 author_profile: true
 redirect_from:
 - /about/
@@ -9,19 +9,23 @@ redirect_from:
 ---
 
 ## Hi there!
-I am a PhD student in Computer Science at the [Center for Language and Speech Processing](https://www.clsp.jhu.edu/), [Johns Hopkins University](https://www.jhu.edu/), advised by [Daniel Khashabi](https://danielkhashabi.com/) and [Benjamin Van Durme](https://www.cs.jhu.edu/~vandurme/). My research focuses on **reinforcement learning for language-model agents, code understanding and generation, and grounded reasoning for scientific research**.
+I am a PhD student in Computer Science at the [Center for Language and Speech Processing](https://www.clsp.jhu.edu/), [Johns Hopkins University](https://www.jhu.edu/), advised by [Daniel Khashabi](https://danielkhashabi.com/) and [Benjamin Van Durme](https://www.cs.jhu.edu/~vandurme/). My research focuses on **post-training and evaluation for large language models and agents**, with applications to **code generation** and **AI for Science**.
 
 Previously, I completed a Master of Language Technologies at the [Language Technologies Institute, Carnegie Mellon University](https://www.lti.cs.cmu.edu/), working with [Teruko Mitamura](https://www.cs.cmu.edu/~teruko/) and [Daniel Fried](https://dpfried.github.io/). I received my B.Sc. in Computer Science & Mathematics and Economics from the [Hong Kong University of Science and Technology](https://hkust.edu.hk/), where I worked with [Yangqiu Song](https://www.cse.ust.hk/~yqsong/) in the [Knowledge Computation Group](https://github.com/HKUST-KnowComp). I also spent time as a research intern at JHU with Benjamin Van Durme.
 
 [Publications]({{ '/publications/' | relative_url }}) · [Experience](#experience) · [CV]({{ '/cv/' | relative_url }})
 
-## Research Themes
-I want to build agents that can learn from feedback, collaborate with people, and carry out complex tasks in dynamic environments. My current work explores four connected directions:
+## Research Focus
 
-- **Reinforcement learning for long-horizon agents.** How can an agent learn from a reward that arrives only after many decisions? I study multi-turn RL, finer-grained credit assignment, and denser learned reward signals, including verifiers of code semantic equivalence.
-- **Code understanding and generation.** I develop evaluation and learning methods for realistic coding tasks, from repository-level semantic equivalence to code optimization through execution feedback and inference-time search.
-- **Grounded reasoning for scientific research.** I study how AI can help researchers synthesize literature, assess scientific claims, and extend research code. This includes literature-review tables, grounded paper critiques, and experiments that test research claims.
-- **Human–AI interaction.** I am interested in how people and AI systems can communicate, collaborate, and adapt to one another, especially when feedback is richer than a single score.
+I study how to improve LLMs and agents after pretraining, and how to evaluate their ability to solve complex tasks. My work connects two directions:
+
+- **LLM and agentic post-training.** I study reinforcement learning for multi-turn, long-horizon agents, with a focus on finer-grained credit assignment and informative reward signals. I am also interested in learning from execution feedback and rich human feedback.
+- **Evaluation of LLMs and agents.** I develop benchmarks and evaluation methods that test semantic understanding, grounded reasoning, and the ability to complete realistic tasks.
+
+### Applications
+
+- **Code generation.** Repository-level code generation and understanding, semantic equivalence, and code optimization through execution feedback and inference-time search.
+- **AI for Science.** Literature synthesis, grounded scientific critique, autonomous research-code extensions, and experiments that test scientific claims.
 
 In the past, I also worked on information extraction, controlled generation, discourse analysis, and knowledge graph completion.
 

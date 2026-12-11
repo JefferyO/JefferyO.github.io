@@ -15,7 +15,7 @@ Contact: jou6 [at] jh [dot] edu\
 
 ## Research Interests
 
-Long-horizon, multi-turn reinforcement learning for language-model agents; credit assignment and learned reward signals; code understanding, generation, and semantic equivalence; grounded scientific reasoning; and human–AI interaction.
+Post-training and evaluation for LLMs and agents, with applications to code generation and AI for Science. Specific interests include long-horizon, multi-turn reinforcement learning; credit assignment and learned reward signals; repository-level code understanding and semantic equivalence; and grounded scientific reasoning.
 
 ## Education
 
