@@ -13,7 +13,7 @@ I am a PhD student in Computer Science at the [Center for Language and Speech Pr
 
 Previously, I completed a Master of Language Technologies at the [Language Technologies Institute, Carnegie Mellon University](https://www.lti.cs.cmu.edu/), working with [Teruko Mitamura](https://www.cs.cmu.edu/~teruko/) and [Daniel Fried](https://dpfried.github.io/). I received my B.Sc. in Computer Science & Mathematics and Economics from the [Hong Kong University of Science and Technology](https://hkust.edu.hk/), where I worked with [Yangqiu Song](https://www.cse.ust.hk/~yqsong/) in the [Knowledge Computation Group](https://github.com/HKUST-KnowComp). I also spent time as a research intern at JHU with Benjamin Van Durme.
 
-[Publications]({{ '/publications/' | relative_url }}) · [Experience](#experience) · [CV]({{ '/cv/' | relative_url }})
+[Publications]({{ '/publications/' | relative_url }}) · [Experience](#experience) · [CV (PDF)]({{ '/files/Jiefu_Ou_Resume.pdf' | relative_url }})
 
 ## Research Focus
 
@@ -42,7 +42,7 @@ In the past, I also worked on information extraction, controlled generation, dis
 
 {% include experience.md %}
 
-See my [CV]({{ '/cv/' | relative_url }}) for education, teaching, academic service, and awards.
+See my [resume (PDF)]({{ '/files/Jiefu_Ou_Resume.pdf' | relative_url }}) for education, teaching, academic service, and awards.
 
 ## Visitors
 
