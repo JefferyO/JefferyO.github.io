@@ -1,0 +1,17 @@
+/* Keep long publication titles readable within the existing academic theme. */
+.archive .publication-title {
+  margin-top: 1.75em;
+  margin-bottom: 0.45em;
+  font-size: 1em;
+  line-height: 1.45;
+}
+
+.archive .publication-title + p {
+  margin-top: 0;
+}
+
+/* Leave room above headings when following research and experience links. */
+.publication-title,
+#experience {
+  scroll-margin-top: 1.5em;
+}
