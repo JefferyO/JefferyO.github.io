@@ -15,3 +15,67 @@
 #experience {
   scroll-margin-top: 1.5em;
 }
+
+/* A compact, readable introduction and research overview on the home page. */
+.compact-profile {
+  #main {
+    margin-top: 1.25em;
+  }
+
+  .page {
+    @include breakpoint($large) {
+      padding-right: 0;
+    }
+  }
+
+  .profile-overview {
+    line-height: 1.45;
+
+    @include breakpoint($large) {
+      /* Keep the next section below a desktop screenshot, without clipping content. */
+      min-height: calc(100vh - 10rem);
+    }
+
+    > p {
+      margin-bottom: 0.75em;
+    }
+
+    a {
+      color: mix(#000, $link-color, 35%);
+    }
+
+    h2 {
+      margin: 1em 0 0.75em;
+      padding-bottom: 0.35em;
+    }
+  }
+
+  .profile-links {
+    font-size: 0.9em;
+  }
+
+  .research-grid {
+    display: grid;
+    gap: 1.25em 1.75em;
+
+    @include breakpoint($medium) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .research-direction {
+    h3 {
+      margin: 0 0 0.35em;
+      font-size: 1em;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .research-papers {
+      margin-top: 0.3em;
+      font-size: 0.9em;
+    }
+  }
+}
