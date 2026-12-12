@@ -72,4 +72,4 @@ See my [resume (PDF)]({{ '/files/Jiefu_Ou_Resume.pdf' | relative_url }}) for edu
 
 ## Visitors
 
-<script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=SKcjgzgQyI-EES5nZZIvRwf28tW3deze8IRxPDpf-hE&cl=ffffff&w=a"></script>
+{% include visitor-map.html %}
